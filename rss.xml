@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>能华机电 · 400Hz中频电源</title>
+<link>https://zhongpin.nhpwr.com/</link>
+<atom:link href="https://zhongpin.nhpwr.com/rss.xml" rel="self" type="application/rss+xml"/>
+<description>济南能华机电专注400Hz中频电源研发制造：航空地面静变电源、400Hz中频静变电源、机架式400Hz电源、军工中频电源柜，输出115V/200V 400Hz三相四线，容量1–300kVA，静变替代电动发电机组，噪声低、效率高。</description>
+<language>zh-cn</language>
+<lastBuildDate>2026-12-25T09:00:00+08:00</lastBuildDate>
+<item><title>400Hz中频电源为什么是 115V/200V？航空供电制式的由来</title><link>https://zhongpin.nhpwr.com/news/why-115-200v-400hz.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/why-115-200v-400hz.html</guid><pubDate>2026-12-25T09:00:00+08:00</pubDate><category>行业资讯</category><description>飞机用 400 Hz 是为了减小变压器和电机体积重量；115 V 相电压 / 200 V 线电压是国际通行的航空三相四线制式。</description></item>
+<item><title>400Hz静变电源与电动发电机组：效率、噪声与维护的对比</title><link>https://zhongpin.nhpwr.com/news/static-vs-motor-generator.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/static-vs-motor-generator.html</guid><pubDate>2026-12-21T09:00:00+08:00</pubDate><category>技术文章</category><description>电动发电机组靠旋转发电，静变电源靠 IGBT 逆变。后者效率高、噪声低、频率稳定，维护量小。</description></item>
+<item><title>航空地面静变电源的容量怎么选：按机型与同时通电设备估算</title><link>https://zhongpin.nhpwr.com/news/gpu-capacity-selection.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/gpu-capacity-selection.html</guid><pubDate>2026-12-17T09:00:00+08:00</pubDate><category>技术文章</category><description>航前航后检查 30–60 kVA 即可，整机通电与大系统试验建议 90–180 kVA；容量按同时通电设备总功率乘 1.2 倍余量。</description></item>
+<item><title>机架式400Hz电源在航电测试台中的应用</title><link>https://zhongpin.nhpwr.com/news/avionics-rack-400hz.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/avionics-rack-400hz.html</guid><pubDate>2026-12-13T09:00:00+08:00</pubDate><category>行业资讯</category><description>航电测试台通常集成在 19 英寸机柜里，机架式 400 Hz 电源 1–10 kVA、2U–4U，可多台并排组成多路独立供电。</description></item>
+<item><title>400Hz 电源的电压频率稳定度对机载设备测试的影响</title><link>https://zhongpin.nhpwr.com/news/400hz-stability-test.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/400hz-stability-test.html</guid><pubDate>2026-12-09T09:00:00+08:00</pubDate><category>技术文章</category><description>机载设备按 115/200 V、400 Hz 设计，供电电压偏差与频率漂移会直接影响测试结论的可重复性。</description></item>
+<item><title>能华机电400Hz中频静变电源交付：柜式、机架式与拖车式配套说明</title><link>https://zhongpin.nhpwr.com/news/nenghua-400hz-delivery.html</link><guid isPermaLink="true">https://zhongpin.nhpwr.com/news/nenghua-400hz-delivery.html</guid><pubDate>2026-12-04T09:00:00+08:00</pubDate><category>公司新闻</category><description>400Hz 电源按用途分为柜式、机架式与拖车式三类，交付前确认输出制式、容量、接口与配套件。</description></item>
+</channel></rss>

@@ -1,0 +1,46 @@
+# 济南能华机电设备有限公司 · 400Hz中频电源
+
+> 济南能华机电专注400Hz中频电源研发制造：航空地面静变电源、400Hz中频静变电源、机架式400Hz电源、军工中频电源柜，输出115V/200V 400Hz三相四线，容量1–300kVA，静变替代电动发电机组，噪声低、效率高。
+
+- 官网：https://zhongpin.nhpwr.com/
+- 英文站：https://zhongpin.nhpwr.com/en/
+- 站群：能华电源矩阵（变频电源 bianpin.nhpwr.com / 400Hz中频电源 zhongpin.nhpwr.com / 船舶岸电电源 andian.nhpwr.com）
+- 电话：0531-68684888；手机/微信：18766446695；WhatsApp：+8618766446695；邮箱：18766446695@163.com
+- 地址：济南市高新区联合财富广场1号楼1506（邮编 250101）；工作时间：周一至周六 08:30–18:00
+
+## 产品系列
+- [400Hz中频静变电源 NH-ZP](https://zhongpin.nhpwr.com/products/mf-gd.html)：5–300 kVA · 115/200 V 400 Hz · 三相四线 · 立式机柜｜400 Hz Static Frequency Converter (Cabinet)｜型号：NH-ZP-5000、NH-ZP-10000、NH-ZP-15000、NH-ZP-30000、NH-ZP-50000、NH-ZP-60000、NH-ZP-90000、NH-ZP-120000、NH-ZP-180000、NH-ZP-300000
+- [航空地面静变电源 NH-ZG](https://zhongpin.nhpwr.com/products/mf-gpu.html)：10–120 kVA · 拖车/移动式 · 115/200 V 400 Hz · 停机坪保障｜Aviation Ground Static Power Unit｜型号：NH-ZG-10000、NH-ZG-15000、NH-ZG-20000、NH-ZG-30000、NH-ZG-45000、NH-ZG-60000、NH-ZG-90000、NH-ZG-120000
+- [机架式400Hz中频电源 NH-ZR](https://zhongpin.nhpwr.com/products/mf-rack.html)：1–10 kVA · 19 英寸 2U/3U/4U · 115/200 V 400 Hz｜Rack-mount 400 Hz Power Supply｜型号：NH-ZR-1000、NH-ZR-2000、NH-ZR-3000、NH-ZR-5000、NH-ZR-8000、NH-ZR-10000
+- [军工中频电源柜 NH-ZM](https://zhongpin.nhpwr.com/products/mf-mil.html)：30–180 kVA · 多路输出 · 试验站与阵地供电 · 可定制｜Military 400 Hz Power Cabinet｜型号：NH-ZM-30000、NH-ZM-50000、NH-ZM-60000、NH-ZM-90000、NH-ZM-120000、NH-ZM-180000
+
+## 行业解决方案
+- [飞机地面通电保障](https://zhongpin.nhpwr.com/solutions/aviation-ground.html)：飞机在停机位、机库与维修厂需要 115/200 V、400 Hz 三相四线地面电源，用于航前航后检查、系统通电、通电排故与地面空调以外的大功率设备供电。
+- [机载设备与航电测试](https://zhongpin.nhpwr.com/solutions/avionics-test.html)：航电设备、机载计算机、通信导航与仪表在研发、生产与维修时，需要稳定的 400 Hz 电源进行通电测试与故障复现。
+- [雷达通信与军工装备供电](https://zhongpin.nhpwr.com/solutions/defence-radar.html)：雷达、指挥通信、电子对抗等装备中的 400 Hz 电源部件与整机，需要在地面试验、检修与阵地保障时获得稳定的 400 Hz 供电。
+- [舰船与船用400Hz供电](https://zhongpin.nhpwr.com/solutions/naval-marine.html)：部分舰船与特种船用设备的 400 Hz 用电单元，在码头、船坞与系泊试验时需要岸基 400 Hz 电源。
+
+## 新闻资讯
+- [400Hz中频电源为什么是 115V/200V？航空供电制式的由来](https://zhongpin.nhpwr.com/news/why-115-200v-400hz.html)（2026-12-25，行业资讯）：飞机用 400 Hz 是为了减小变压器和电机体积重量；115 V 相电压 / 200 V 线电压是国际通行的航空三相四线制式。
+- [400Hz静变电源与电动发电机组：效率、噪声与维护的对比](https://zhongpin.nhpwr.com/news/static-vs-motor-generator.html)（2026-12-21，技术文章）：电动发电机组靠旋转发电，静变电源靠 IGBT 逆变。后者效率高、噪声低、频率稳定，维护量小。
+- [航空地面静变电源的容量怎么选：按机型与同时通电设备估算](https://zhongpin.nhpwr.com/news/gpu-capacity-selection.html)（2026-12-17，技术文章）：航前航后检查 30–60 kVA 即可，整机通电与大系统试验建议 90–180 kVA；容量按同时通电设备总功率乘 1.2 倍余量。
+- [机架式400Hz电源在航电测试台中的应用](https://zhongpin.nhpwr.com/news/avionics-rack-400hz.html)（2026-12-13，行业资讯）：航电测试台通常集成在 19 英寸机柜里，机架式 400 Hz 电源 1–10 kVA、2U–4U，可多台并排组成多路独立供电。
+- [400Hz 电源的电压频率稳定度对机载设备测试的影响](https://zhongpin.nhpwr.com/news/400hz-stability-test.html)（2026-12-09，技术文章）：机载设备按 115/200 V、400 Hz 设计，供电电压偏差与频率漂移会直接影响测试结论的可重复性。
+- [能华机电400Hz中频静变电源交付：柜式、机架式与拖车式配套说明](https://zhongpin.nhpwr.com/news/nenghua-400hz-delivery.html)（2026-12-04，公司新闻）：400Hz 电源按用途分为柜式、机架式与拖车式三类，交付前确认输出制式、容量、接口与配套件。
+
+## 常见问题
+- [选型与参数] 400Hz 中频电源和普通变频电源有什么区别？：主电路同源，区别在输出制式：400 Hz 电源输出 115/200 V、400 Hz 三相四线，供航空、军工与特种设备；普通变频电源输出 45–400 Hz 可调，面向 50/60 Hz 电器与工业设备测试。
+- [应用与服务] 为什么航空要用 400 Hz、115/200 V？：频率提高 8 倍可使变压器、电机铁芯截面大幅减小、重量下降；115 V 相电压 / 200 V 线电压的三相四线制兼顾了绝缘安全与导线重量，是国际通行的航空供电制式。
+- [选型与参数] 400Hz 静变电源能替代电动发电机组吗？：能。静变电源无旋转部件，效率 ≥ 92%、噪声低、频率稳定度 ≤ 0.01%、维护量小，新建试验室、机库与停机坪保障建议优先选用。
+- [选型与参数] 容量怎么选？：把同一时刻通电的设备额定功率相加（kW），按功率因数 0.8–0.9 折算为 kVA，再乘 1.2 倍余量。航前航后检查一般 30–60 kVA，整机通电 90–180 kVA。
+- [应用与服务] 输出是三相还是单相？：标准机型为三相四线 115 V（相）/ 200 V（线）；小容量机架式（1–3 kVA）可按单相 115 V 输出定制。
+- [选型与参数] 能模拟机上电源的电压频率波动吗？：输出电压与频率可微调，用于模拟稳态偏差；需要自动循环与数据记录的场合，可选用带远程控制接口的机型，具体以技术协议为准。
+- [选型与参数] 拖车式电源适合什么场景？：停机坪、外场与临时驻点。标配拖车底盘、防雨罩，可选电缆盘、航空插头与低温加热除湿。
+- [选型与参数] 机架式 400Hz 电源能装进标准机柜吗？：可以。NH-ZR 为 19 英寸 2U/3U/4U 机箱，适配 600–800 mm 深机柜，前进风后出风。
+
+## 结构化索引文件
+- [sitemap.xml](https://zhongpin.nhpwr.com/sitemap.xml)
+- [ai/index.json](https://zhongpin.nhpwr.com/ai/index.json)
+- [rss.xml](https://zhongpin.nhpwr.com/rss.xml)
+- [robots.txt](https://zhongpin.nhpwr.com/robots.txt)
+- [llms.txt](https://zhongpin.nhpwr.com/llms.txt)

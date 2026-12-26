@@ -1,0 +1,694 @@
+{
+ "schema": "nenghua-site-ai-index/1.0",
+ "updated": "2026-12-27",
+ "site": {
+  "name": "能华机电 · 400Hz中频电源",
+  "domain": "zhongpin.nhpwr.com",
+  "url": "https://zhongpin.nhpwr.com/",
+  "en_url": "https://zhongpin.nhpwr.com/en/",
+  "language": [
+   "zh-CN",
+   "en"
+  ],
+  "title": "400Hz中频电源_400Hz静变电源_航空地面电源_军工400Hz电源 - 济南能华机电设备有限公司",
+  "description": "济南能华机电专注400Hz中频电源研发制造：航空地面静变电源、400Hz中频静变电源、机架式400Hz电源、军工中频电源柜，输出115V/200V 400Hz三相四线，容量1–300kVA，静变替代电动发电机组，噪声低、效率高。",
+  "keywords": [
+   "400Hz中频电源",
+   "400Hz电源",
+   "中频电源",
+   "400Hz静变电源",
+   "航空地面电源",
+   "航空静变电源",
+   "军用400Hz电源",
+   "中频静变电源",
+   "400Hz变频电源"
+  ]
+ },
+ "company": {
+  "name": "济南能华机电设备有限公司",
+  "en_name": "Jinan Nenghua Electromechanical Equipment Co., Ltd.",
+  "parent_group": "能华电源站群 nhpwr.com",
+  "address": "济南市高新区联合财富广场1号楼1506",
+  "postcode": "250101",
+  "tel": "0531-68684888",
+  "mobile_wechat": "18766446695",
+  "whatsapp": "+8618766446695",
+  "email": "18766446695@163.com",
+  "hours": "周一至周六 08:30–18:00"
+ },
+ "sites": [
+  {
+   "id": "bianpin",
+   "name": "变频电源",
+   "en_name": "Variable Frequency Power Supply",
+   "url": "https://bianpin.nhpwr.com/"
+  },
+  {
+   "id": "zhongpin",
+   "name": "400Hz中频电源",
+   "en_name": "400 Hz Medium Frequency Power",
+   "url": "https://zhongpin.nhpwr.com/"
+  },
+  {
+   "id": "andian",
+   "name": "船舶岸电电源",
+   "en_name": "Ship Shore Power",
+   "url": "https://andian.nhpwr.com/"
+  }
+ ],
+ "products": [
+  {
+   "id": "mf-gd",
+   "code": "NH-ZP",
+   "name": "400Hz中频静变电源",
+   "en_name": "400 Hz Static Frequency Converter (Cabinet)",
+   "category": "400Hz中频静变电源",
+   "category_en": "Static Frequency Converter",
+   "capacity_range": "5–300 kVA · 115/200 V 400 Hz · 三相四线 · 立式机柜",
+   "rated_voltage_v": 200,
+   "phase": 3,
+   "url": "https://zhongpin.nhpwr.com/products/mf-gd.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/products/mf-gd.html",
+   "summary": "NH-ZP 系列 400Hz 中频静变电源把三相 380 V/50 Hz 市电变换为 115 V（相）/ 200 V（线）、400 Hz 三相四线中频电源，容量 5–300 kVA，立式机柜结构，用于飞机地面通电、机载设备试验与雷达通信设备供电，静变替代电动发电机组。",
+   "features": [
+    {
+     "title": "静变替代旋变",
+     "detail": "无旋转部件，效率 ≥ 92%，噪声低、维护量小。"
+    },
+    {
+     "title": "115/200 V · 400 Hz",
+     "detail": "三相四线输出，频率稳定度 ≤ 0.01%。"
+    },
+    {
+     "title": "突加负载恢复快",
+     "detail": "数字闭环控制，负载突变时电压快速恢复。"
+    },
+    {
+     "title": "隔离输出",
+     "detail": "输出隔离变压器，适合给机载与精密电子设备供电。"
+    },
+    {
+     "title": "触摸屏监测",
+     "detail": "三相电压、电流、频率、功率同屏显示。"
+    },
+    {
+     "title": "多柜并联",
+     "detail": "180–300 kVA 多柜并联，按需扩容。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "5 / 10 / 15 / 30 / 50 / 60 / 90 / 120 / 180 / 300 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "400 Hz（频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "115 V（相）/ 200 V（线），三相四线"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 92%"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷"
+    },
+    {
+     "name": "结构形式",
+     "value": "立式机柜（5–120 kVA）；多柜并联（180–300 kVA）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-ZP-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 14.4,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-5000.html"
+    },
+    {
+     "model": "NH-ZP-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 28.9,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-10000.html"
+    },
+    {
+     "model": "NH-ZP-15000",
+     "capacity_kva": 15,
+     "rated_current_a": 43.3,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-15000.html"
+    },
+    {
+     "model": "NH-ZP-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 86.6,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-30000.html"
+    },
+    {
+     "model": "NH-ZP-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 144.3,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-50000.html"
+    },
+    {
+     "model": "NH-ZP-60000",
+     "capacity_kva": 60,
+     "rated_current_a": 173.2,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-60000.html"
+    },
+    {
+     "model": "NH-ZP-90000",
+     "capacity_kva": 90,
+     "rated_current_a": 259.8,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-90000.html"
+    },
+    {
+     "model": "NH-ZP-120000",
+     "capacity_kva": 120,
+     "rated_current_a": 346.4,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-120000.html"
+    },
+    {
+     "model": "NH-ZP-180000",
+     "capacity_kva": 180,
+     "rated_current_a": 519.6,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-180000.html"
+    },
+    {
+     "model": "NH-ZP-300000",
+     "capacity_kva": 300,
+     "rated_current_a": 866.1,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zp-300000.html"
+    }
+   ]
+  },
+  {
+   "id": "mf-gpu",
+   "code": "NH-ZG",
+   "name": "航空地面静变电源",
+   "en_name": "Aviation Ground Static Power Unit",
+   "category": "航空地面电源",
+   "category_en": "Aviation Ground Power",
+   "capacity_range": "10–120 kVA · 拖车/移动式 · 115/200 V 400 Hz · 停机坪保障",
+   "rated_voltage_v": 200,
+   "phase": 3,
+   "url": "https://zhongpin.nhpwr.com/products/mf-gpu.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/products/mf-gpu.html",
+   "summary": "NH-ZG 系列航空地面静变电源在 NH-ZP 基础上增加拖车式移动底盘、防雨罩、输出电缆盘与航空供电插头，容量 10–120 kVA，用于停机坪、机库外场与野外临时驻点的飞机地面通电保障。",
+   "features": [
+    {
+     "title": "拖车式底盘",
+     "detail": "四轮拖车，牵引杆与驻车制动，停机位间灵活转场。"
+    },
+    {
+     "title": "防雨罩",
+     "detail": "户外停放与雨天作业防护。"
+    },
+    {
+     "title": "航空插头与电缆盘",
+     "detail": "按机型接口选配输出电缆与插头。"
+    },
+    {
+     "title": "紧急停机",
+     "detail": "面板与遥控急停按钮。"
+    },
+    {
+     "title": "低温适配",
+     "detail": "可选机柜加热除湿，适应寒冷地区外场。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "10 / 15 / 20 / 30 / 45 / 60 / 90 / 120 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "400 Hz（频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "115 V（相）/ 200 V（线），三相四线"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "效率",
+     "value": "≥ 91%"
+    },
+    {
+     "name": "结构形式",
+     "value": "拖车式移动底盘 + 防雨罩"
+    },
+    {
+     "name": "可选配置",
+     "value": "电缆盘、航空插头、计量表计、加热除湿"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-ZG-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 28.9,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-10000.html"
+    },
+    {
+     "model": "NH-ZG-15000",
+     "capacity_kva": 15,
+     "rated_current_a": 43.3,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-15000.html"
+    },
+    {
+     "model": "NH-ZG-20000",
+     "capacity_kva": 20,
+     "rated_current_a": 57.7,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-20000.html"
+    },
+    {
+     "model": "NH-ZG-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 86.6,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-30000.html"
+    },
+    {
+     "model": "NH-ZG-45000",
+     "capacity_kva": 45,
+     "rated_current_a": 129.9,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-45000.html"
+    },
+    {
+     "model": "NH-ZG-60000",
+     "capacity_kva": 60,
+     "rated_current_a": 173.2,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-60000.html"
+    },
+    {
+     "model": "NH-ZG-90000",
+     "capacity_kva": 90,
+     "rated_current_a": 259.8,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-90000.html"
+    },
+    {
+     "model": "NH-ZG-120000",
+     "capacity_kva": 120,
+     "rated_current_a": 346.4,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zg-120000.html"
+    }
+   ]
+  },
+  {
+   "id": "mf-rack",
+   "code": "NH-ZR",
+   "name": "机架式400Hz中频电源",
+   "en_name": "Rack-mount 400 Hz Power Supply",
+   "category": "机架式400Hz电源",
+   "category_en": "Rack-mount 400 Hz",
+   "capacity_range": "1–10 kVA · 19 英寸 2U/3U/4U · 115/200 V 400 Hz",
+   "rated_voltage_v": 200,
+   "phase": 3,
+   "url": "https://zhongpin.nhpwr.com/products/mf-rack.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/products/mf-rack.html",
+   "summary": "NH-ZR 系列机架式 400Hz 中频电源为 19 英寸标准机箱，容量 1–10 kVA，输出 115/200 V、400 Hz 三相四线（或单相），用于航电测试台、机柜集成与实验室 400 Hz 设备供电。",
+   "features": [
+    {
+     "title": "19 英寸机架式",
+     "detail": "2U / 3U / 4U，适配标准航电测试机柜。"
+    },
+    {
+     "title": "115/200 V · 400 Hz",
+     "detail": "三相四线输出，可按需微调电压。"
+    },
+    {
+     "title": "远程控制",
+     "detail": "RS485 标配，RS232 / LAN 可选。"
+    },
+    {
+     "title": "多台并排",
+     "detail": "前进风后出风，机柜内多台安装不热堆积。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "1 / 2 / 3 / 5 / 8 / 10 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "单相 220 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "400 Hz（频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "115 V（相）/ 200 V（线），三相四线"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "结构形式",
+     "value": "19 英寸机架式 2U / 3U / 4U"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485 标配；RS232 / LAN 可选"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-ZR-1000",
+     "capacity_kva": 1,
+     "rated_current_a": 2.9,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-1000.html"
+    },
+    {
+     "model": "NH-ZR-2000",
+     "capacity_kva": 2,
+     "rated_current_a": 5.8,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-2000.html"
+    },
+    {
+     "model": "NH-ZR-3000",
+     "capacity_kva": 3,
+     "rated_current_a": 8.7,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-3000.html"
+    },
+    {
+     "model": "NH-ZR-5000",
+     "capacity_kva": 5,
+     "rated_current_a": 14.4,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-5000.html"
+    },
+    {
+     "model": "NH-ZR-8000",
+     "capacity_kva": 8,
+     "rated_current_a": 23.1,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-8000.html"
+    },
+    {
+     "model": "NH-ZR-10000",
+     "capacity_kva": 10,
+     "rated_current_a": 28.9,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zr-10000.html"
+    }
+   ]
+  },
+  {
+   "id": "mf-mil",
+   "code": "NH-ZM",
+   "name": "军工中频电源柜",
+   "en_name": "Military 400 Hz Power Cabinet",
+   "category": "军工中频电源柜",
+   "category_en": "Military 400 Hz Cabinet",
+   "capacity_range": "30–180 kVA · 多路输出 · 试验站与阵地供电 · 可定制",
+   "rated_voltage_v": 200,
+   "phase": 3,
+   "url": "https://zhongpin.nhpwr.com/products/mf-mil.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/products/mf-mil.html",
+   "summary": "NH-ZM 系列军工中频电源柜面向试验站、修理厂与阵地保障场景，容量 30–180 kVA，可配置多路独立输出、远程监控与车载/方舱安装，按用户技术要求定制。",
+   "features": [
+    {
+     "title": "多路独立输出",
+     "detail": "一套柜体 2–4 路 400 Hz 输出，独立设定与保护。"
+    },
+    {
+     "title": "远程监控",
+     "detail": "各路电压、电流、功率与报警状态上传监控台。"
+    },
+    {
+     "title": "环境适配",
+     "detail": "可选防尘防潮、加热除湿、抗振加固。"
+    },
+    {
+     "title": "按需定制",
+     "detail": "容量、路数、接口与结构按技术要求确认。"
+    }
+   ],
+   "specs": [
+    {
+     "name": "额定容量",
+     "value": "30 / 50 / 60 / 90 / 120 / 180 kVA"
+    },
+    {
+     "name": "输入电源",
+     "value": "三相 380 V ±10%，50/60 Hz"
+    },
+    {
+     "name": "输出频率",
+     "value": "400 Hz（频率稳定度 ≤ 0.01%）"
+    },
+    {
+     "name": "输出电压",
+     "value": "115 V（相）/ 200 V（线），三相四线"
+    },
+    {
+     "name": "电压稳定度",
+     "value": "≤ ±1%"
+    },
+    {
+     "name": "波形失真度",
+     "value": "THD ≤ 2%（线性负载）"
+    },
+    {
+     "name": "输出路数",
+     "value": "1–4 路（可定制）"
+    },
+    {
+     "name": "结构形式",
+     "value": "落地柜 / 车载 / 方舱安装（可选）"
+    }
+   ],
+   "models": [
+    {
+     "model": "NH-ZM-30000",
+     "capacity_kva": 30,
+     "rated_current_a": 86.6,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-30000.html"
+    },
+    {
+     "model": "NH-ZM-50000",
+     "capacity_kva": 50,
+     "rated_current_a": 144.3,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-50000.html"
+    },
+    {
+     "model": "NH-ZM-60000",
+     "capacity_kva": 60,
+     "rated_current_a": 173.2,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-60000.html"
+    },
+    {
+     "model": "NH-ZM-90000",
+     "capacity_kva": 90,
+     "rated_current_a": 259.8,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-90000.html"
+    },
+    {
+     "model": "NH-ZM-120000",
+     "capacity_kva": 120,
+     "rated_current_a": 346.4,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-120000.html"
+    },
+    {
+     "model": "NH-ZM-180000",
+     "capacity_kva": 180,
+     "rated_current_a": 519.6,
+     "url": "https://zhongpin.nhpwr.com/products/nh-zm-180000.html"
+    }
+   ]
+  }
+ ],
+ "solutions": [
+  {
+   "id": "aviation-ground",
+   "name": "飞机地面通电保障",
+   "en_name": "Aircraft Ground Power",
+   "url": "https://zhongpin.nhpwr.com/solutions/aviation-ground.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/solutions/aviation-ground.html",
+   "summary": "飞机在停机位、机库与维修厂需要 115/200 V、400 Hz 三相四线地面电源，用于航前航后检查、系统通电、通电排故与地面空调以外的大功率设备供电。",
+   "series": [
+    "mf-gd",
+    "mf-gpu"
+   ]
+  },
+  {
+   "id": "avionics-test",
+   "name": "机载设备与航电测试",
+   "en_name": "Avionics & Airborne Equipment Testing",
+   "url": "https://zhongpin.nhpwr.com/solutions/avionics-test.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/solutions/avionics-test.html",
+   "summary": "航电设备、机载计算机、通信导航与仪表在研发、生产与维修时，需要稳定的 400 Hz 电源进行通电测试与故障复现。",
+   "series": [
+    "mf-rack",
+    "mf-mil"
+   ]
+  },
+  {
+   "id": "defence-radar",
+   "name": "雷达通信与军工装备供电",
+   "en_name": "Radar, Communications & Defence Equipment",
+   "url": "https://zhongpin.nhpwr.com/solutions/defence-radar.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/solutions/defence-radar.html",
+   "summary": "雷达、指挥通信、电子对抗等装备中的 400 Hz 电源部件与整机，需要在地面试验、检修与阵地保障时获得稳定的 400 Hz 供电。",
+   "series": [
+    "mf-mil",
+    "mf-gd",
+    "mf-rack"
+   ]
+  },
+  {
+   "id": "naval-marine",
+   "name": "舰船与船用400Hz供电",
+   "en_name": "Naval & Marine 400 Hz Supply",
+   "url": "https://zhongpin.nhpwr.com/solutions/naval-marine.html",
+   "en_url": "https://zhongpin.nhpwr.com/en/solutions/naval-marine.html",
+   "summary": "部分舰船与特种船用设备的 400 Hz 用电单元，在码头、船坞与系泊试验时需要岸基 400 Hz 电源。",
+   "series": [
+    "mf-gd",
+    "mf-gpu"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "why-115-200v-400hz",
+   "title": "400Hz中频电源为什么是 115V/200V？航空供电制式的由来",
+   "en_title": "Why 400 Hz Power Is 115/200 V: The Origin of Aircraft Power Standards",
+   "url": "https://zhongpin.nhpwr.com/news/why-115-200v-400hz.html",
+   "date": "2026-12-25",
+   "category": "行业资讯",
+   "summary": "飞机用 400 Hz 是为了减小变压器和电机体积重量；115 V 相电压 / 200 V 线电压是国际通行的航空三相四线制式。",
+   "en_summary": "Aircraft use 400 Hz to shrink transformers and motors; 115 V phase / 200 V line is the international three-phase four-wire aircraft standard."
+  },
+  {
+   "id": "static-vs-motor-generator",
+   "title": "400Hz静变电源与电动发电机组：效率、噪声与维护的对比",
+   "en_title": "400 Hz Static Converter vs Motor-Generator Set: Efficiency, Noise and Maintenance",
+   "url": "https://zhongpin.nhpwr.com/news/static-vs-motor-generator.html",
+   "date": "2026-12-21",
+   "category": "技术文章",
+   "summary": "电动发电机组靠旋转发电，静变电源靠 IGBT 逆变。后者效率高、噪声低、频率稳定，维护量小。",
+   "en_summary": "Motor-generator sets generate 400 Hz by rotation; static converters use IGBT inversion — higher efficiency, lower noise, tighter frequency and less maintenance."
+  },
+  {
+   "id": "gpu-capacity-selection",
+   "title": "航空地面静变电源的容量怎么选：按机型与同时通电设备估算",
+   "en_title": "How to Size an Aviation Ground Power Unit",
+   "url": "https://zhongpin.nhpwr.com/news/gpu-capacity-selection.html",
+   "date": "2026-12-17",
+   "category": "技术文章",
+   "summary": "航前航后检查 30–60 kVA 即可，整机通电与大系统试验建议 90–180 kVA；容量按同时通电设备总功率乘 1.2 倍余量。",
+   "en_summary": "30–60 kVA covers most pre/post-flight checks; 90–180 kVA suits full-aircraft energisation. Add up simultaneous loads and allow 1.2x margin."
+  },
+  {
+   "id": "avionics-rack-400hz",
+   "title": "机架式400Hz电源在航电测试台中的应用",
+   "en_title": "Rack-mount 400 Hz Power Supplies in Avionics Test Benches",
+   "url": "https://zhongpin.nhpwr.com/news/avionics-rack-400hz.html",
+   "date": "2026-12-13",
+   "category": "行业资讯",
+   "summary": "航电测试台通常集成在 19 英寸机柜里，机架式 400 Hz 电源 1–10 kVA、2U–4U，可多台并排组成多路独立供电。",
+   "en_summary": "19-inch avionics racks use 1–10 kVA, 2U–4U 400 Hz supplies in parallel for independent feeds to multiple units under test."
+  },
+  {
+   "id": "400hz-stability-test",
+   "title": "400Hz 电源的电压频率稳定度对机载设备测试的影响",
+   "en_title": "Voltage and Frequency Stability of 400 Hz Supplies and Its Effect on Avionics Testing",
+   "url": "https://zhongpin.nhpwr.com/news/400hz-stability-test.html",
+   "date": "2026-12-09",
+   "category": "技术文章",
+   "summary": "机载设备按 115/200 V、400 Hz 设计，供电电压偏差与频率漂移会直接影响测试结论的可重复性。",
+   "en_summary": "Airborne equipment is designed for 115/200 V, 400 Hz. Supply voltage and frequency errors directly affect test repeatability."
+  },
+  {
+   "id": "nenghua-400hz-delivery",
+   "title": "能华机电400Hz中频静变电源交付：柜式、机架式与拖车式配套说明",
+   "en_title": "NENGHUA 400 Hz Static Power Supplies: Cabinet, Rack-mount and Trailer Versions",
+   "url": "https://zhongpin.nhpwr.com/news/nenghua-400hz-delivery.html",
+   "date": "2026-12-04",
+   "category": "公司新闻",
+   "summary": "400Hz 电源按用途分为柜式、机架式与拖车式三类，交付前确认输出制式、容量、接口与配套件。",
+   "en_summary": "Cabinet, rack-mount and trailer 400 Hz units serve hangars, avionics benches and the apron; confirm output standard, capacity, interfaces and accessories before ordering."
+  }
+ ],
+ "faq": [
+  {
+   "category": "选型与参数",
+   "question": "400Hz 中频电源和普通变频电源有什么区别？",
+   "answer": "主电路同源，区别在输出制式：400 Hz 电源输出 115/200 V、400 Hz 三相四线，供航空、军工与特种设备；普通变频电源输出 45–400 Hz 可调，面向 50/60 Hz 电器与工业设备测试。"
+  },
+  {
+   "category": "应用与服务",
+   "question": "为什么航空要用 400 Hz、115/200 V？",
+   "answer": "频率提高 8 倍可使变压器、电机铁芯截面大幅减小、重量下降；115 V 相电压 / 200 V 线电压的三相四线制兼顾了绝缘安全与导线重量，是国际通行的航空供电制式。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "400Hz 静变电源能替代电动发电机组吗？",
+   "answer": "能。静变电源无旋转部件，效率 ≥ 92%、噪声低、频率稳定度 ≤ 0.01%、维护量小，新建试验室、机库与停机坪保障建议优先选用。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "容量怎么选？",
+   "answer": "把同一时刻通电的设备额定功率相加（kW），按功率因数 0.8–0.9 折算为 kVA，再乘 1.2 倍余量。航前航后检查一般 30–60 kVA，整机通电 90–180 kVA。"
+  },
+  {
+   "category": "应用与服务",
+   "question": "输出是三相还是单相？",
+   "answer": "标准机型为三相四线 115 V（相）/ 200 V（线）；小容量机架式（1–3 kVA）可按单相 115 V 输出定制。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "能模拟机上电源的电压频率波动吗？",
+   "answer": "输出电压与频率可微调，用于模拟稳态偏差；需要自动循环与数据记录的场合，可选用带远程控制接口的机型，具体以技术协议为准。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "拖车式电源适合什么场景？",
+   "answer": "停机坪、外场与临时驻点。标配拖车底盘、防雨罩，可选电缆盘、航空插头与低温加热除湿。"
+  },
+  {
+   "category": "选型与参数",
+   "question": "机架式 400Hz 电源能装进标准机柜吗？",
+   "answer": "可以。NH-ZR 为 19 英寸 2U/3U/4U 机箱，适配 600–800 mm 深机柜，前进风后出风。"
+  }
+ ],
+ "index_files": {
+  "sitemap": "https://zhongpin.nhpwr.com/sitemap.xml",
+  "rss": "https://zhongpin.nhpwr.com/rss.xml",
+  "llms": "https://zhongpin.nhpwr.com/llms.txt",
+  "robots": "https://zhongpin.nhpwr.com/robots.txt"
+ }
+}
