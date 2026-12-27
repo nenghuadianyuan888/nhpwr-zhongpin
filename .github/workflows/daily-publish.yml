@@ -33,7 +33,7 @@ jobs:
       - name: Generate 10 articles and rebuild static site
         env:
           SITE_SUB: zhongpin
-          NEW_URLS_FILE: ${{{{ runner.temp }}}}/new_urls.txt
+          NEW_URLS_FILE: ${{ runner.temp }}/new_urls.txt
         run: python3 _generator/daily_publish.py
 
       - name: Prepare deploy directory
@@ -60,8 +60,8 @@ jobs:
       - name: Submit new URLs to IndexNow and Bing
         continue-on-error: true
         env:
-          BING_API_KEY: ${{{{ secrets.BING_API_KEY }}}}
-        run: python3 _generator/submit_daily.py "${{{{ runner.temp }}}}/new_urls.txt"
+          BING_API_KEY: ${{ secrets.BING_API_KEY }}
+        run: python3 _generator/submit_daily.py "${{ runner.temp }}/new_urls.txt"
 
       - name: Sync built site and commit to GitHub
         run: |
