@@ -2,8 +2,8 @@
 # 允许所有搜索引擎及 AI 检索/训练爬虫访问，并开放结构化索引文件。
 User-agent: *
 Allow: /
-Disallow: /404.html
-Disallow: /en/404.html
+Disallow: /404
+Disallow: /en/404
 
 User-agent: Googlebot
 Allow: /
