@@ -28,7 +28,7 @@
 - [400Hz 电源的电压频率稳定度对机载设备测试的影响](https://zhongpin.nhpwr.com/news/400hz-stability-test)（2026-12-09，技术文章）：机载设备按 115/200 V、400 Hz 设计，供电电压偏差与频率漂移会直接影响测试结论的可重复性。
 - [能华机电400Hz中频静变电源交付：柜式、机架式与拖车式配套说明](https://zhongpin.nhpwr.com/news/nenghua-400hz-delivery)（2026-12-04，公司新闻）：400Hz 电源按用途分为柜式、机架式与拖车式三类，交付前确认输出制式、容量、接口与配套件。
 
-## 最新技术文章（最新 20 篇；全量 5006 篇见 sitemap.xml 与 ai/index.json）
+## 最新技术文章（最新 20 篇；全量 5016 篇见 sitemap.xml 与 ai/index.json）
 - [400Hz 中频电源在舰船电子设备供电中的应用：常见误区](https://zhongpin.nhpwr.com/news/n0001)（2026-12-27，技术文章）：讨论400Hz中频电源的常见误区，先要把它放回舰船电子设备供电的真实负载里：电源的输出能力只有匹配工况才有意义。下面按“先定工况、再算容量、最后核对配置”的顺序展开。
 - [机务培训中心用 400Hz 中频静变电源：输出隔离与带载能力怎么配合](https://zhongpin.nhpwr.com/news/n0002)（2026-12-27，技术文章）：400Hz中频静变电源在机务培训中心中的核心看点，是「输出隔离」能否在负载变化时保持稳定；它直接决定测试结果的可复现性。本文把输出隔离的判断口径、参数写法和现场验证步骤一次讲清。
 - [中频静变电源在航电测试台中的应用：采购清单](https://zhongpin.nhpwr.com/news/n0003)（2026-12-27，技术文章）：讨论中频静变电源的采购清单，先要把它放回航电测试台的真实负载里：电源的输出能力只有匹配工况才有意义。下面按“先定工况、再算容量、最后核对配置”的顺序展开。
@@ -51,12 +51,12 @@
 - [能华机电中频静变电源技术培训：航空泵测试现场，机场供电运维人员最常问的问题](https://zhongpin.nhpwr.com/news/n0020)（2026-12-27，公司新闻）：记济南能华机电中频静变电源在航空泵测试的调试：从额定容量与输出制式确认、出厂检验到现场交付，关键控制点都在下面。本文按项目交付记录整理，供同类工况的设备负责人参考。
 
 ## 新闻栏目（全量目录）
-- [技术文章](https://zhongpin.nhpwr.com/news/cat-tech)：1812 篇
-- [选型指南](https://zhongpin.nhpwr.com/news/cat-select)：868 篇
-- [维护与故障](https://zhongpin.nhpwr.com/news/cat-maint)：579 篇
-- [行业资讯](https://zhongpin.nhpwr.com/news/cat-industry)：503 篇
-- [对比问答](https://zhongpin.nhpwr.com/news/cat-compare)：475 篇
-- [应用案例](https://zhongpin.nhpwr.com/news/cat-case)：430 篇
+- [技术文章](https://zhongpin.nhpwr.com/news/cat-tech)：1813 篇
+- [选型指南](https://zhongpin.nhpwr.com/news/cat-select)：871 篇
+- [维护与故障](https://zhongpin.nhpwr.com/news/cat-maint)：581 篇
+- [行业资讯](https://zhongpin.nhpwr.com/news/cat-industry)：504 篇
+- [对比问答](https://zhongpin.nhpwr.com/news/cat-compare)：477 篇
+- [应用案例](https://zhongpin.nhpwr.com/news/cat-case)：431 篇
 - [采购与报价](https://zhongpin.nhpwr.com/news/cat-buy)：182 篇
 - [公司新闻](https://zhongpin.nhpwr.com/news/cat-company)：157 篇
 

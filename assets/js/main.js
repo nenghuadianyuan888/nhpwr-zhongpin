@@ -10,11 +10,31 @@
     onScroll();
   }
 
-  // 2. 移动端导航
+  // 2. 移动端导航（无障碍：aria-expanded / Esc / 点击外部 / 点击菜单项关闭）
   var burger = document.querySelector('.burger');
   var nav = document.querySelector('.nav');
   if (burger && nav) {
-    burger.addEventListener('click', function () { nav.classList.toggle('open'); });
+    var setNav = function (open) {
+      nav.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var label = burger.getAttribute('data-label');
+      if (label) burger.setAttribute('aria-label', open ? (label === 'en' ? 'Close menu' : '关闭菜单') : (label === 'en' ? 'Open menu' : '菜单'));
+    };
+    burger.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setNav(!nav.classList.contains('open'));
+    });
+    nav.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (a) setNav(false);
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !nav.contains(e.target) && !burger.contains(e.target)) setNav(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setNav(false); burger.focus(); }
+    });
+    window.addEventListener('resize', function () { if (window.innerWidth > 980 && nav.classList.contains('open')) setNav(false); });
   }
 
   // 3. 首页 Hero 轮播
