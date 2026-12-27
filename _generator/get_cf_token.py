@@ -8,10 +8,14 @@ import json, os, sys, urllib.error, urllib.request
 
 BROKER = 'https://gh-auth.nhpwr.com/'
 AUDIENCE = 'nhpwr-pages-bot'
+HEADERS = {
+    'User-Agent': 'nhpwr-daily-publish-bot/1.0 (+https://bianpin.nhpwr.com)',
+    'Accept': 'application/json',
+}
 
 
 def fetch(url, headers):
-    req = urllib.request.Request(url, headers=headers)
+    req = urllib.request.Request(url, headers={**HEADERS, **headers})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.read().decode()
