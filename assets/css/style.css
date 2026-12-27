@@ -439,3 +439,41 @@ details.faq .ans{padding:0 20px 18px;color:#3d4552;line-height:1.95;border-top:1
 .more-link svg{width:15px;height:15px;flex:none}
 .btn svg,.pn svg,.article svg,.grp-links svg,.adv svg,.sol-points svg{flex:none}
 .crumb svg{width:13px;height:13px;flex:none}
+
+/* ---------- 批量文章 / 分页 / 长文组件 ---------- */
+.pills a.pill{text-decoration:none}
+.nstat{text-align:center;color:var(--gray);font-size:14px;margin:-18px 0 24px}
+.nstat b{color:var(--blue)}
+.pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:38px 0 8px}
+.pager a,.pager span{display:inline-block;min-width:38px;padding:8px 12px;border:1px solid #dfe4ea;border-radius:3px;text-align:center;font-size:14px;color:#3d4552;background:#fff}
+.pager a:hover{border-color:var(--blue2);color:var(--blue)}
+.pager .cur{background:var(--blue);border-color:var(--blue);color:#fff}
+.pager .dis{color:#b5bcc6;background:#f7f8fa}
+.pager .gap{border:0;background:transparent;min-width:18px;padding:8px 2px;color:var(--gray)}
+.pager-info{text-align:center;color:var(--gray);font-size:13px;margin-bottom:20px}
+.art-body h3{font-size:18px;margin:22px 0 10px;color:#1b4f9c}
+.art-body ol{margin:6px 0 18px;padding-left:22px}
+.art-body ol li{line-height:2;color:#2f3743;font-size:16px;padding-left:4px}
+.art-body .tbl-wrap{overflow-x:auto;margin:14px 0 20px}
+.art-body table.tbl{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.7}
+.art-body table.tbl th{background:#f1f6fd;color:#123a7a;text-align:left;font-weight:600}
+.art-body table.tbl th,.art-body table.tbl td{border:1px solid #e3e9f0;padding:9px 12px;vertical-align:top}
+.art-body table.tbl tr:nth-child(even) td{background:#fafcff}
+.art-body .art-faq{margin:10px 0 18px}
+.art-body .art-faq details.faq{border:1px solid #e3e9f0;border-radius:4px;padding:0 16px;margin-bottom:10px;background:#fff}
+.art-body .art-faq summary{cursor:pointer;font-weight:600;padding:13px 0;color:#1b2430;list-style:none}
+.art-body .art-faq summary::-webkit-details-marker{display:none}
+.art-body .art-faq summary::before{content:"Q";display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;margin-right:8px}
+.art-body .art-faq .ans{padding:0 0 14px 30px;color:#3a4350;font-size:15px;line-height:1.9}
+.art-body .art-concl{margin:26px 0 20px;padding:16px 20px;background:#f4f8ff;border-left:4px solid var(--blue);border-radius:0 6px 6px 0;color:#26303c;font-size:15.5px;line-height:1.95}
+.art-body .art-concl span{display:inline-block;background:var(--blue);color:#fff;font-size:12px;padding:1px 8px;border-radius:3px;margin-right:8px;vertical-align:2px}
+.art-body .art-links{margin:24px 0 8px;padding:16px 20px;border:1px solid #e3e9f0;border-radius:6px;background:#fbfcfe}
+.art-body .art-links h3{margin:0 0 8px;font-size:16px;color:#123a7a}
+.art-body .art-links ul{list-style:none;margin:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.art-body .art-links ul li{padding-left:0;margin:0;line-height:1.9;font-size:14.5px}
+.art-body .art-links ul li::before{display:none}
+@media (max-width:640px){
+  .art-body table.tbl{min-width:520px}
+  .art-body .art-links ul{display:block}
+  .pager a,.pager span{min-width:32px;padding:6px 9px;font-size:13px}
+}
